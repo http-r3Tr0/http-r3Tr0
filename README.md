@@ -1,60 +1,41 @@
-<div align="center">
+# Fernando Nunes
 
-# 👋 Hello, world! I'm Fernando Nunes
+Data analyst focused on financial markets, risk, and quantitative research.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&color=F44336&center=true&width=435&lines=Welcome+to+my+GitHub!;I'm+a+Back-end+Developer;I+build+things+that+inspire+me" alt="Typing SVG" />
-</a>
+## About me
 
-</div>
+I work on data analysis, statistical modeling, and historical backtesting across financial and pricing markets. I am currently deepening my SQL skills for analytical workloads while building a research portfolio focused on risk estimation, probability calibration, and portfolio stress testing.
 
-<br>
+## Currently working on
 
-<div align="center">
+Structured progression from data analysis and SQL workflows to quantitative modeling:
 
-### 📊 GitHub Stats
+- **Foundations — SQL & Data Analysis:**
+  - `b3-tail-risk-simulator` — Tail risk analysis and Monte Carlo simulation for Brazilian equities.
+  - `macro-surprise-event-study` — Event study of IPCA surprises and COPOM decisions using leak-free `as-of` temporal joins.
+- **Quantitative Methods — Calibration, Microstructure & Optimization:**
+  - `fii-markowitz-stress-optimizer` — Mean-variance optimization and interest-rate stress testing for Brazilian REITs (FIIs).
+  - `odds-calibration-ev-backtest` — Probability calibration audit and historical +EV backtest in sports odds markets.
+  - `crypto-microstructure-basis-analyzer` — Spread, spot-perpetual basis, funding, and volatility regime analysis with SQL window functions.
 
-<a href="https://github.com/http-r3Tr0">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=http-r3Tr0&theme=gruvbox" alt="Profile Details" />
-</a>
+## Tech stack
 
-<br>
+- **Python:** Pandas, NumPy, SciPy, Statsmodels, Matplotlib, Plotly
+- **SQL:** SQLite, PostgreSQL, window functions
+- **Spreadsheets:** Excel, Google Sheets
+- **Version Control:** Git, GitHub
 
-<a href="https://github.com/http-r3Tr0">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=http-r3Tr0&theme=gruvbox" alt="Stats" />
-</a>
-<a href="https://github.com/http-r3Tr0">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=http-r3Tr0&theme=gruvbox" alt="Repos per Language" />
-</a>
+## Featured projects
 
-</div>
+| Project | Focus | Short Description | Repository |
+| :--- | :--- | :--- | :--- |
+| **b3-tail-risk-simulator** | Risk & Data Analysis | Tail risk comparison (Normal vs. fat tails), VaR/CVaR (95%/99%), max drawdown, and 10,000-path Monte Carlo simulation on B3 equities. | [Link](https://github.com/http-r3Tr0/b3-tail-risk-simulator) |
+| **macro-surprise-event-study** | Event Study & SQL | CAR (`t-5` to `t+5`) analysis of IPCA surprises and COPOM rate decisions on USD/BRL and Brazilian ETFs with `as-of` joins. | [Link](https://github.com/http-r3Tr0/macro-surprise-event-study) |
+| **fii-markowitz-stress-optimizer** | Optimization & Stress Test | Markowitz Efficient Frontier optimization for FIIs with weight caps, Sharpe Ratio evaluation, and Selic hiking cycle stress tests. | [Link](https://github.com/http-r3Tr0/fii-markowitz-stress-optimizer) |
+| **odds-calibration-ev-backtest** | Calibration & Backtest | Overround removal, calibration curves, Brier Score audit, and historical flat vs. fractional Kelly backtest on football odds. | [Link](https://github.com/http-r3Tr0/odds-calibration-ev-backtest) |
+| **crypto-microstructure-basis-analyzer** | Microstructure & SQL | Bid-ask spread, spot-perpetual basis, funding rates, execution costs, and SQL window-function volatility regimes on Binance data. | [Link](https://github.com/http-r3Tr0/crypto-microstructure-basis-analyzer) |
 
-<hr>
+## Contact
 
-### 🛠️ Tech Stack
-
-#### Main Stack & Frameworks
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/Python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Apache Maven](https://img.shields.io/badge/Apache%20Maven-%23C71A36.svg?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-
-#### OS & Environment
-![Pop!_OS](https://img.shields.io/badge/Pop!_OS-%2348B9C7.svg?style=for-the-badge&logo=popos&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-%231793D1.svg?style=for-the-badge&logo=archlinux&logoColor=white)
-![NixOS](https://img.shields.io/badge/NixOS-%235277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white)
-
----
-
-### 📬 Connect with me
-
-<a href="mailto:fernantonios1227@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-<a href="https://www.linkedin.com/in/fernando-antonio-54b8a9327/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+- **Email:** fernantonios1227@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/fernando-antonio-54b8a9327/
